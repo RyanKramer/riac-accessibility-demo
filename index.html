@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RIAC 6-Airport WCAG 2.1 AA Accessibility Prototype | DynamicDuo LLC</title>
+  <meta name="description" content="Interactive WCAG 2.1 Level AA remediation prototype for Rhode Island Airport Corporation (RIAC) RFP #38112 covering PVD and Rhode Island's five general aviation airports." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%276%27 fill=%27%230C1E35%27/%3E%3Ctext x=%2716%27 y=%2722%27 font-family=%27sans-serif%27 font-size=%2715%27 font-weight=%27700%27 fill=%27%23FFFFFF%27 text-anchor=%27middle%27%3ERI%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="top-utility-bar" role="region" aria-label="RFP Compliance Status">
+    <div class="container utility-inner">
+      <div class="utility-left">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span><strong>RIAC RFP #38112 Prototype</strong> &mdash; WCAG 2.1 Level AA &middot; 28 CFR Part 35, Subpart H</span>
+      </div>
+      <div class="utility-right">
+        <span class="pill-verify">0 axe-core AA Violations</span>
+        <span>Prepared by <strong>DynamicDuo LLC</strong></span>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-link">
+        <span class="brand-mark" aria-hidden="true">RI</span>
+        <span class="brand-text">
+          <span class="brand-title">RIAC Digital Accessibility</span>
+          <span class="brand-sub">6-Airport WCAG 2.1 AA Remediation Blueprint</span>
+        </span>
+      </a>
+
+      <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-expanded="false" aria-controls="primary-nav">
+        Menu
+      </button>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary navigation">
+        <ul>
+          <li><a href="#airport-switcher">6-Airport Templates</a></li>
+          <li><a href="#before-after">Before / After Inspector</a></li>
+          <li><a href="#archive-viewer">PDF &amp; Archive Viewer</a></li>
+          <li><a href="#remediation-tracker">April 26 Tracker</a></li>
+          <li><a href="#staff-training">Staff Training</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <section id="top" class="hero" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">
+            <span class="iata-badge">PVD</span>
+            <span class="iata-badge">BID</span>
+            <span class="iata-badge">UUU</span>
+            <span class="iata-badge">SFZ</span>
+            <span class="iata-badge">OQU</span>
+            <span class="iata-badge">WST</span>
+            <span class="eyebrow-text">Live Baseline Audited Dec 22, 2026</span>
+          </div>
+          <h1 id="hero-heading">Source-Level WCAG 2.1 AA Remediation for All Six Rhode Island Airport Websites</h1>
+          <p class="hero-lead">
+            No accessibility overlays. No superficial widgets. This interactive prototype demonstrates remediated WordPress/Elementor templates, keyboard-safe flight status boards, accessible PDF/HTML archives, and a milestone-driven roadmap to meet the <strong>April 26, 2027</strong> DOJ ADA Title II deadline.
+          </p>
+          <div class="hero-actions">
+            <a href="#airport-switcher" class="btn btn-primary">Explore 6-Airport Templates</a>
+            <a href="#before-after" class="btn btn-secondary">Inspect Live flyri.com Fixes</a>
+          </div>
+        </div>
+
+        <aside class="flight-telemetry-card" aria-label="Compliance Milestone Board">
+          <div class="board-header">
+            <span class="board-title">COMPLIANCE FLIGHT BOARD</span>
+            <span class="board-code">RFP #38112</span>
+          </div>
+          <dl class="board-rows">
+            <div class="board-row">
+              <dt>STATUTORY DEADLINE</dt>
+              <dd class="amber-val">APR 26, 2027</dd>
+            </div>
+            <div class="board-row">
+              <dt>CERTIFICATION GATE</dt>
+              <dd>MAR 26, 2027</dd>
+            </div>
+            <div class="board-row">
+              <dt>FINAL REVIEW GATE</dt>
+              <dd>APR 09, 2027</dd>
+            </div>
+            <div class="board-row">
+              <dt>IN-SCOPE DOMAINS</dt>
+              <dd>6 WORDPRESS SITES</dd>
+            </div>
+            <div class="board-row">
+              <dt>EST. INVENTORY</dt>
+              <dd>695 PAGES &middot; 852 FILES</dd>
+            </div>
+            <div class="board-row">
+              <dt>PROTOTYPE AUDIT</dt>
+              <dd class="green-val">PASS &mdash; 0 VIOLATIONS</dd>
+            </div>
+          </dl>
+          <div class="board-footer">
+            <span>100% U.S.-Based Engineering &middot; Dual-Track Auditor Ready</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="metrics-strip" aria-label="Live Baseline Audit Summary">
+      <div class="container metrics-grid">
+        <div class="metric-card">
+          <span class="metric-num">6 / 6</span>
+          <span class="metric-label">RIAC websites audited live on Dec 22, 2026 &mdash; all share WordPress + Elementor + Astra architecture</span>
+        </div>
+        <div class="metric-card">
+          <span class="metric-num">100%</span>
+          <span class="metric-label">Shared header/footer template fixes resolve <code>link-name</code> defects across all 6 domains at once</span>
+        </div>
+        <div class="metric-card">
+          <span class="metric-num">23</span>
+          <span class="metric-label">Verified baseline axe-core violation nodes across homepage, procurement &amp; 5 GA landing pages</span>
+        </div>
+        <div class="metric-card">
+          <span class="metric-num">2</span>
+          <span class="metric-label">Live remote RIAC staff training sessions included to keep new pages &amp; PDFs compliant post-launch</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="airport-switcher" class="section" aria-labelledby="switcher-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">MODULE 01 &mdash; REMEDIATED WORDPRESS / ELEMENTOR SHELL</span>
+          <h2 id="switcher-heading">Accessible 6-Airport Template Switcher</h2>
+          <p class="section-desc">
+            Switch between Rhode Island T. F. Green International Airport (PVD) and all five General Aviation state airports. Each view uses a single <code>&lt;h1&gt;</code> hierarchy, accessible landmark regions, 4.5:1+ contrast tokens, and arrow-key navigable tabs.
+          </p>
+        </div>
+
+        <div class="airport-tablist" role="tablist" aria-label="Rhode Island Airport Corporation Websites">
+          <button type="button" role="tab" id="tab-pvd" aria-selected="true" aria-controls="panel-airport" data-airport="pvd" class="airport-tab is-active">
+            <span class="tab-code">PVD</span>
+            <span class="tab-name">T. F. Green Intl</span>
+          </button>
+          <button type="button" role="tab" id="tab-bid" aria-selected="false" aria-controls="panel-airport" data-airport="bid" class="airport-tab" tabindex="-1">
+            <span class="tab-code">BID</span>
+            <span class="tab-name">Block Island</span>
+          </button>
+          <button type="button" role="tab" id="tab-uuu" aria-selected="false" aria-controls="panel-airport" data-airport="uuu" class="airport-tab" tabindex="-1">
+            <span class="tab-code">UUU</span>
+            <span class="tab-name">Newport State</span>
+          </button>
+          <button type="button" role="tab" id="tab-sfz" aria-selected="false" aria-controls="panel-airport" data-airport="sfz" class="airport-tab" tabindex="-1">
+            <span class="tab-code">SFZ</span>
+            <span class="tab-name">North Central</span>
+          </button>
+          <button type="button" role="tab" id="tab-oqu" aria-selected="false" aria-controls="panel-airport" data-airport="oqu" class="airport-tab" tabindex="-1">
+            <span class="tab-code">OQU</span>
+            <span class="tab-name">Quonset State</span>
+          </button>
+          <button type="button" role="tab" id="tab-wst" aria-selected="false" aria-controls="panel-airport" data-airport="wst" class="airport-tab" tabindex="-1">
+            <span class="tab-code">WST</span>
+            <span class="tab-name">Westerly State</span>
+          </button>
+        </div>
+
+        <div id="panel-airport" role="tabpanel" aria-labelledby="tab-pvd" class="airport-preview-shell">
+          <div class="preview-browser-bar">
+            <span class="browser-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+            <span class="browser-url" id="preview-url">https://flyri.com/</span>
+            <span class="browser-badge">WCAG 2.1 AA Verified Template</span>
+          </div>
+
+          <div class="preview-body">
+            <div class="preview-hero-band">
+              <div>
+                <span class="preview-kicker" id="preview-kicker">COMMERCIAL SERVICE &middot; WARWICK, RI</span>
+                <h3 id="preview-title">Rhode Island T. F. Green International Airport (PVD)</h3>
+                <p id="preview-summary">Accessible traveler portal featuring semantic flight tables, keyboard-safe disclosure menus, screen-reader-friendly terminal alerts, and HTML-first parking &amp; procurement access.</p>
+              </div>
+              <div class="preview-alert-box" role="status" aria-live="polite" id="preview-alert">
+                <strong>Operational Notice:</strong> All terminals, covered garages, and ADA shuttle routes operating normally.
+              </div>
+            </div>
+
+            <div class="flight-controls">
+              <div class="control-group">
+                <label for="board-filter">Filter schedule / services:</label>
+                <select id="board-filter">
+                  <option value="all">All Entries</option>
+                  <option value="On Time">On Time / Open</option>
+                  <option value="Boarding">Boarding / Active</option>
+                  <option value="Notice">Advisory / Notice</option>
+                </select>
+              </div>
+              <div class="control-group">
+                <label for="board-search">Search code, route, or service:</label>
+                <input type="search" id="board-search" placeholder="e.g., MCO, BWI, FBO, Runway..." />
+              </div>
+              <p class="live-status" id="board-live-status" aria-live="polite">Showing 5 accessible records for PVD.</p>
+            </div>
+
+            <div class="table-wrap" tabindex="0" role="region" aria-label="Scrollable airport status table">
+              <table class="accessible-table">
+                <caption id="table-caption">PVD Sample Flight &amp; Traveler Status Board (Remediated Semantic Table)</caption>
+                <thead>
+                  <tr>
+                    <th scope="col" id="col-1">Flight / ID</th>
+                    <th scope="col" id="col-2">Carrier / Service</th>
+                    <th scope="col" id="col-3">Origin / Destination</th>
+                    <th scope="col" id="col-4">Time / Hours</th>
+                    <th scope="col" id="col-5">Status</th>
+                  </tr>
+                </thead>
+                <tbody id="airport-table-body"></tbody>
+              </table>
+            </div>
+
+            <div class="preview-cards-grid" id="preview-cards"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="before-after" class="section section-alt" aria-labelledby="inspector-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">MODULE 02 &mdash; REAL FINDINGS FROM DEC 22, 2026 AUDIT</span>
+          <h2 id="inspector-heading">Before / After WCAG 2.1 AA Code Remediation Inspector</h2>
+          <p class="section-desc">
+            Every defect below was captured directly from live RIAC pages via Playwright + axe-core 4.14.1 on December 22, 2026. Toggle any finding to compare the current production HTML against our source-level remediated fix.
+          </p>
+        </div>
+
+        <div class="inspector-layout">
+          <div class="finding-list" role="tablist" aria-label="Audited WCAG 2.1 AA Findings" aria-orientation="vertical">
+            <button type="button" role="tab" id="find-tab-0" aria-selected="true" aria-controls="finding-detail" data-finding="0" class="finding-btn is-active">
+              <span class="sev-badge sev-critical">Critical</span>
+              <span class="finding-btn-title">Elementor Nav Disclosure ARIA</span>
+              <span class="finding-btn-meta">aria-allowed-attr &middot; WCAG 4.1.2 &middot; flyri.com (5 nodes)</span>
+            </button>
+            <button type="button" role="tab" id="find-tab-1" aria-selected="false" aria-controls="finding-detail" data-finding="1" class="finding-btn" tabindex="-1">
+              <span class="sev-badge sev-serious">Serious</span>
+              <span class="finding-btn-title">Empty Header / Footer Links</span>
+              <span class="finding-btn-meta">link-name &middot; WCAG 2.4.4 / 4.1.2 &middot; All 6 sites (12 nodes)</span>
+            </button>
+            <button type="button" role="tab" id="find-tab-2" aria-selected="false" aria-controls="finding-detail" data-finding="2" class="finding-btn" tabindex="-1">
+              <span class="sev-badge sev-critical">Critical</span>
+              <span class="finding-btn-title">Swiper Carousel ARIA Children</span>
+              <span class="finding-btn-meta">aria-required-children &middot; WCAG 1.3.1 &middot; flyri.com</span>
+            </button>
+            <button type="button" role="tab" id="find-tab-3" aria-selected="false" aria-controls="finding-detail" data-finding="3" class="finding-btn" tabindex="-1">
+              <span class="sev-badge sev-serious">Serious</span>
+              <span class="finding-btn-title">OpenGov Iframe &amp; Color-Only Links</span>
+              <span class="finding-btn-meta">frame-title &amp; link-in-text-block &middot; Procurement page</span>
+            </button>
+            <button type="button" role="tab" id="find-tab-4" aria-selected="false" aria-controls="finding-detail" data-finding="4" class="finding-btn" tabindex="-1">
+              <span class="sev-badge sev-moderate">Structural</span>
+              <span class="finding-btn-title">Multiple H1s &amp; 2021 Overlay Policy</span>
+              <span class="finding-btn-meta">WCAG 1.3.1 &amp; 28 CFR Part 35 &middot; flyri.com</span>
+            </button>
+          </div>
+
+          <div id="finding-detail" role="tabpanel" aria-labelledby="find-tab-0" class="finding-panel">
+            <div class="finding-panel-top">
+              <div>
+                <span class="finding-wcag-tag" id="fd-wcag">WCAG 2.1 Level A &mdash; SC 4.1.2 Name, Role, Value</span>
+                <h3 id="fd-title">Elementor / SmartMenus Primary Navigation Disclosure</h3>
+              </div>
+              <div class="mode-toggle" role="group" aria-label="View mode">
+                <button type="button" id="btn-mode-both" class="mode-btn is-active" aria-pressed="true">Side-by-Side</button>
+                <button type="button" id="btn-mode-after" class="mode-btn" aria-pressed="false">Remediated Only</button>
+              </div>
+            </div>
+
+            <p id="fd-impact" class="finding-summary"></p>
+
+            <div class="code-compare" id="code-compare">
+              <div class="code-box code-before" id="code-before-box">
+                <div class="code-box-head">
+                  <span class="code-label label-fail">BEFORE &mdash; Live Production Defect</span>
+                  <span class="code-selector" id="fd-selector"></span>
+                </div>
+                <pre><code id="fd-before-code"></code></pre>
+              </div>
+
+              <div class="code-box code-after">
+                <div class="code-box-head">
+                  <span class="code-label label-pass">AFTER &mdash; Source-Level WCAG 2.1 AA Fix</span>
+                  <span class="code-selector">WordPress Child Theme / Template</span>
+                </div>
+                <pre><code id="fd-after-code"></code></pre>
+              </div>
+            </div>
+
+            <div class="verify-callout">
+              <strong>Verification Evidence:</strong> <span id="fd-verify"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="archive-viewer" class="section" aria-labelledby="archive-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">MODULE 03 &mdash; 582 LINKED + 270 UNLINKED FILES</span>
+          <h2 id="archive-heading">Accessible Document &amp; Historical Archive Triage</h2>
+          <p class="section-desc">
+            Instead of blindly remediating obsolete files at inflated per-page rates, DynamicDuo LLC triages RIAC's ~852 files into <strong>Active HTML-First + PDF/UA Documents</strong> and a clearly segregated <strong>28 CFR &sect; 35.201 Historical Archive</strong> with on-demand accessible fulfillment.
+          </p>
+        </div>
+
+        <div class="archive-controls">
+          <div class="filter-pills" role="group" aria-label="Filter document classification">
+            <button type="button" class="pill-btn is-active" data-doc-filter="all" aria-pressed="true">All Sample Records (6)</button>
+            <button type="button" class="pill-btn" data-doc-filter="active" aria-pressed="false">Active PDF/UA + HTML</button>
+            <button type="button" class="pill-btn" data-doc-filter="archive" aria-pressed="false">28 CFR &sect; 35.201 Archive</button>
+          </div>
+          <p class="live-status" id="doc-live-status" aria-live="polite">Showing 6 sample RIAC records.</p>
+        </div>
+
+        <div class="doc-grid" id="doc-grid"></div>
+      </div>
+    </section>
+
+    <section id="remediation-tracker" class="section section-alt" aria-labelledby="tracker-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">MODULE 04 &mdash; DUAL-TRACK VERIFICATION SCHEDULE</span>
+          <h2 id="tracker-heading">6-Airport April 26, 2027 Remediation Tracker</h2>
+          <p class="section-desc">
+            Track remediation sprints across all six websites and four delivery phases, aligned directly to RIAC's <strong>March 26 Certification</strong>, <strong>April 9 Final Review</strong>, and <strong>April 26 Statutory Deadline</strong>. Check off deliverables below to simulate sprint progress.
+          </p>
+        </div>
+
+        <div class="progress-banner" role="region" aria-label="Simulated remediation completion">
+          <div class="progress-meta">
+            <strong id="progress-label">Phase Milestones Completed: 4 of 8 (50%)</strong>
+            <span id="progress-target">Target Gate: Certification by March 26, 2027</span>
+          </div>
+          <div class="progress-track" role="progressbar" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100" aria-labelledby="progress-label" id="progress-bar">
+            <div class="progress-fill" id="progress-fill" style="width: 50%;"></div>
+          </div>
+        </div>
+
+        <div class="tracker-grid" id="tracker-grid"></div>
+      </div>
+    </section>
+
+    <section id="staff-training" class="section" aria-labelledby="training-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker">MODULE 05 &mdash; SUSTAINABLE GOVERNANCE</span>
+          <h2 id="training-heading">Two Remote RIAC Staff Training Sessions</h2>
+          <p class="section-desc">
+            Compliance on April 26, 2027 only lasts if staff can publish accessible updates on April 27. Our fixed-fee base engagement includes two live remote workshops, recorded for future onboarding, plus written WordPress &amp; PDF checklists.
+          </p>
+        </div>
+
+        <div class="accordion-list">
+          <div class="accordion-item">
+            <h3>
+              <button type="button" class="accordion-trigger" aria-expanded="true" aria-controls="train-panel-1" id="train-btn-1">
+                <span>Session 1: Accessible WordPress, Elementor &amp; Web Authoring (90 Minutes, Remote)</span>
+                <span class="acc-icon" aria-hidden="true">&minus;</span>
+              </button>
+            </h3>
+            <div id="train-panel-1" class="accordion-panel" role="region" aria-labelledby="train-btn-1">
+              <ul>
+                <li><strong>Semantic Structure in Elementor:</strong> Single <code>&lt;h1&gt;</code> discipline, nested heading outlines, landmark regions, and avoiding empty icon links.</li>
+                <li><strong>Non-Text &amp; Media Accessibility:</strong> Writing purposeful alt text for terminal maps and press photos, captions/transcripts for board videos, and avoiding text-in-images.</li>
+                <li><strong>Forms, Tables &amp; Third-Party Embeds:</strong> Labeling form inputs, structuring flight/parking tables with <code>&lt;th scope&gt;</code>, and adding accessible <code>title</code> attributes to OpenGov/vendor iframes.</li>
+                <li><strong>5-Minute Pre-Publish QA Drill:</strong> Keyboard-only Tab/Shift+Tab check + axe DevTools browser pass before clicking Publish.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <h3>
+              <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="train-panel-2" id="train-btn-2">
+                <span>Session 2: Accessible PDF/UA Creation, HTML-First Publishing &amp; Archive Governance (90 Minutes, Remote)</span>
+                <span class="acc-icon" aria-hidden="true">+</span>
+              </button>
+            </h3>
+            <div id="train-panel-2" class="accordion-panel" role="region" aria-labelledby="train-btn-2" hidden>
+              <ul>
+                <li><strong>When to Publish HTML vs. PDF:</strong> Converting high-traffic notices, procurement regulations, and airport advisories into accessible web pages instead of scanned PDFs.</li>
+                <li><strong>Source-Document Tagging (Word / Adobe Acrobat Pro):</strong> Heading styles, reading order, table headers, document language, and PDF/UA validation via PAC 2024.</li>
+                <li><strong>28 CFR &sect; 35.201 Archive Rules:</strong> Properly segregating historical board minutes and legacy plans into the labeled archive without triggering active-content violations.</li>
+                <li><strong>Public Feedback &amp; Accessibility Statement Workflow:</strong> Maintaining the updated RIAC Accessibility Statement and fulfilling accessible-format requests within 2 business days.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h2 class="footer-heading">DynamicDuo LLC</h2>
+        <p>100% U.S.-Based Accessibility &amp; Full-Stack Engineering &middot; Eagle Mountain, Utah</p>
+        <p>Proposal Prototype for Rhode Island Airport Corporation (RIAC) &mdash; RFP #38112</p>
+      </div>
+      <div class="footer-contact">
+        <p><strong>Ryan Kramer</strong>, Co-Founder &amp; Sole Owner</p>
+        <p><a href="mailto:ryan@dynamicduo.io">ryan@dynamicduo.io</a> &middot; (937) 217-3970</p>
+        <p>2232 E Ranch Rd, Eagle Mountain, UT 84005</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="doc-modal-backdrop" hidden>
+    <div class="modal-dialog" role="dialog" aria-modal="true" aria-labelledby="modal-doc-title" tabindex="-1" id="doc-modal">
+      <div class="modal-header">
+        <h2 id="modal-doc-title">Document Preview</h2>
+        <button type="button" class="modal-close" id="modal-close-btn" aria-label="Close document preview">Close &times;</button>
+      </div>
+      <div class="modal-body" id="modal-doc-body"></div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-primary" id="modal-ok-btn">Return to Archive</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
