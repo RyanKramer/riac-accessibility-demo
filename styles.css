@@ -382,3 +382,17 @@ a:hover { color: var(--navy-900); }
   .control-group { width: 100%; }
   .live-status { margin-left: 0; }
 }
+
+/* Mobile polish: single-row header with brand left and Menu pill right */
+@media (max-width: 680px) {
+  .site-header { position: relative; }
+  .header-inner { flex-wrap: nowrap; gap: 10px; min-height: 62px; }
+  .header-inner .brand-link { min-width: 0; flex: 0 1 auto; }
+  .mobile-menu-btn { flex: none; margin-left: auto; align-items: center; border-radius: 999px; min-height: 40px; padding: 6px 16px; }
+  .primary-nav.is-open { position: absolute; top: 100%; left: 0; right: 0; z-index: 60; background: var(--white); padding: 6px 20px 12px; border-bottom: 1px solid var(--slate-200, #E2E8F0); box-shadow: 0 12px 24px rgba(15,23,42,.14); }
+  .primary-nav a { display: block; padding: 10px 2px; }
+}
+@media (max-width: 359px) {
+  .brand-title { font-size: 0.95rem; }
+  .brand-sub { font-size: 0.7rem; }
+}
